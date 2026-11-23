@@ -1,0 +1,16 @@
+[
+  {
+    "id": "u1",
+    "name": "Alice Admin",
+    "email": "admin@test.com",
+    "passwordHash": "$2b$10$DwpY7mMHSqp.x/xN7wDD.Os/PRr/MlSnnqPP46C6HVyXlYd/ZsNsi",
+    "role": "admin"
+  },
+  {
+    "id": "u2",
+    "name": "Bob User",
+    "email": "user@test.com",
+    "passwordHash": "$2b$10$3IiXV9IeFFsCUuqLzOxiOuXaX/KIw66qO9Xu2kA26pD7raq9nTp6e",
+    "role": "user"
+  }
+]
