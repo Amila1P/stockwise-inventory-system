@@ -16,5 +16,15 @@
     "price": 6.5,
     "description": "80gsm white printer paper.",
     "createdAt": "2026-11-21T09:00:00.000Z"
+  },
+  {
+    "name": "Blue Pen (Box)",
+    "category": "Stationery",
+    "quantity": 10,
+    "price": 3.02,
+    "description": "Bold Point Pen bundle",
+    "createdBy": "u1",
+    "id": "159a271b-055e-47f9-ac00-c0ca049ae2ef",
+    "createdAt": "2026-11-25T07:18:10.192Z"
   }
 ]

@@ -13,6 +13,8 @@ export type Item = {
   createdBy?: string;
 };
 
+export const LOW_STOCK_THRESHOLD = 5;
+
 const DATA_DIR = process.env.DATA_DIR || path.join(process.cwd(), "data");
 const FILE = path.join(DATA_DIR, "inventory.json");
 
