@@ -12,7 +12,7 @@ export default async function Navbar() {
           StockWise
         </Link>
 
-        <div className="flex items-center gap-4 text-sm font-medium">
+        <div className="flex w-full items-center justify-between text-xs font-medium sm:text-sm md:w-auto md:justify-end md:gap-4">
           {session ? (
             <>
               <Link href="/dashboard" className="text-slate-600 hover:text-indigo-600">
@@ -21,7 +21,7 @@ export default async function Navbar() {
               <Link href="/inventory" className="text-slate-600 hover:text-indigo-600">
                 Inventory
               </Link>
-              <span className="hidden text-slate-500 sm:inline">
+              <span className="text-slate-500">
                 {session.name}{" "}
                 <span className="rounded bg-indigo-100 px-1.5 py-0.5 text-xs uppercase text-indigo-700">
                   {session.role}
