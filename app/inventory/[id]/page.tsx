@@ -62,7 +62,7 @@ export default async function ItemPage({
 
         {isAdmin && (
           <div className="mt-6 border-t border-slate-100 pt-4">
-            <DeleteButton id={item.id} />
+            <DeleteButton id={item.id} name={item.name}/>
           </div>
         )}
       </div>

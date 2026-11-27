@@ -80,7 +80,7 @@ export async function addItemAction(
   // 5. Refresh cached pages, then redirect
   revalidatePath("/inventory");
   revalidatePath("/dashboard");
-  redirect("/inventory");
+  redirect("/inventory?added=1");
 }
 
 export async function deleteItemAction(
@@ -91,7 +91,7 @@ export async function deleteItemAction(
   const session = await getSession();
   if (!session) redirect("/login");
 
-  // 2. ROLE CHECK ON THE SERVER: this is what the brief marks
+  // 2. ROLE Check
   if (session.role !== "admin") {
     return { error: "Not allowed: only administrators can delete items." };
   }
@@ -111,5 +111,5 @@ export async function deleteItemAction(
 
   revalidatePath("/inventory");
   revalidatePath("/dashboard");
-  redirect("/inventory");
+  redirect("/inventory?deleted=1");
 }

@@ -66,7 +66,7 @@ export default async function InventoryPage() {
                       >
                         View
                       </Link>
-                      {isAdmin && <DeleteButton id={item.id} compact />}
+                      {isAdmin && <DeleteButton id={item.id} name={item.name} compact />}
                     </div>
                   </td>
                 </tr>

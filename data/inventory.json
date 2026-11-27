@@ -28,13 +28,33 @@
     "createdAt": "2026-11-25T07:18:10.192Z"
   },
   {
-    "name": "Black Pen (Box)",
+    "name": "Black Pen Box",
     "category": "Stationery",
-    "quantity": 2,
-    "price": 3.5,
-    "description": "Bolt Point Pens",
+    "quantity": 3,
+    "price": 2.4,
+    "description": "",
     "createdBy": "u1",
-    "id": "c436ea79-7fa8-4e4c-95dd-5d2200f64f47",
-    "createdAt": "2026-11-25T20:33:16.366Z"
+    "id": "9bedd8a7-779b-4c6f-bcd0-549844366d1e",
+    "createdAt": "2026-11-27T14:34:44.844Z"
+  },
+  {
+    "name": "Pencil Cases",
+    "category": "Stationery",
+    "quantity": 50,
+    "price": 1.5,
+    "description": "Have Many Colors.",
+    "createdBy": "u1",
+    "id": "10ae4d80-b36e-454a-b3ce-7269abd5dd6e",
+    "createdAt": "2026-11-27T14:37:04.877Z"
+  },
+  {
+    "name": "Eraser",
+    "category": "Stationery",
+    "quantity": 65,
+    "price": 0.45,
+    "description": "",
+    "createdBy": "u2",
+    "id": "783d4c0e-8112-4b27-a1d3-0871399045d3",
+    "createdAt": "2026-11-27T14:38:19.879Z"
   }
 ]
