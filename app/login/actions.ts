@@ -22,12 +22,11 @@ export async function loginAction(
   const valid = user ? await bcrypt.compare(password, user.passwordHash) : false;
 
   if (!user || !valid) {
-    // Same message for both cases, so attackers can't tell which emails exist
     return { error: "Invalid email or password." };
   }
 
   await createSession(user);
-  redirect("/dashboard");
+  redirect("/dashboard?login=success");
 }
 
 export async function logoutAction() {

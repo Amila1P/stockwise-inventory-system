@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getSession } from "@/lib/auth";
 import { getItems, LOW_STOCK_THRESHOLD } from "@/lib/inventory";
+import LoginSuccessToast from "@/components/LoginSuccessToast";
 
 function StatCard({
   label,
@@ -37,7 +38,7 @@ export default async function DashboardPage() {
 
   return (
     <div>
-      {/* Header with user name and role */}
+      <LoginSuccessToast />
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold">Dashboard</h1>
