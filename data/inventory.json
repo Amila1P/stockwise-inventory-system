@@ -26,5 +26,15 @@
     "createdBy": "u1",
     "id": "159a271b-055e-47f9-ac00-c0ca049ae2ef",
     "createdAt": "2026-11-25T07:18:10.192Z"
+  },
+  {
+    "name": "Black Pen (Box)",
+    "category": "Stationery",
+    "quantity": 2,
+    "price": 3.5,
+    "description": "Bolt Point Pens",
+    "createdBy": "u1",
+    "id": "c436ea79-7fa8-4e4c-95dd-5d2200f64f47",
+    "createdAt": "2026-11-25T20:33:16.366Z"
   }
 ]
