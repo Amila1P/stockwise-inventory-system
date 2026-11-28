@@ -15,11 +15,31 @@ export type Item = {
 
 export const LOW_STOCK_THRESHOLD = 5;
 
-const DATA_DIR = process.env.DATA_DIR || path.join(process.cwd(), "data");
+const SEED_FILE = path.join(process.cwd(), "data", "inventory.json");
+
+const DATA_DIR =
+  process.env.DATA_DIR ||
+  (process.env.VERCEL ? "/tmp" : path.join(process.cwd(), "data"));
 const FILE = path.join(DATA_DIR, "inventory.json");
+
+async function ensureDataFile() {
+  if (FILE === SEED_FILE) return; 
+  try {
+    await fs.access(FILE);
+  } catch {
+    await fs.mkdir(DATA_DIR, { recursive: true });
+    let seed = "[]";
+    try {
+      seed = await fs.readFile(SEED_FILE, "utf-8");
+    } catch {
+    }
+    await fs.writeFile(FILE, seed, "utf-8");
+  }
+}
 
 export async function getItems(): Promise<Item[]> {
   try {
+    await ensureDataFile();
     const raw = await fs.readFile(FILE, "utf-8");
     const parsed = JSON.parse(raw);
     return Array.isArray(parsed) ? parsed : [];
