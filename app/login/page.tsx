@@ -66,7 +66,7 @@ export default function LoginPage() {
                   required
                   autoFocus
                   autoComplete="email"
-                  placeholder="you@company.com"
+                  placeholder="admin / user@test.com"
                   defaultValue={state.email}
                   aria-invalid={state.error ? true : undefined}
                   className={inputClass}
@@ -92,7 +92,7 @@ export default function LoginPage() {
                   type={showPassword ? "text" : "password"}
                   required
                   autoComplete="current-password"
-                  placeholder="Enter your password"
+                  placeholder="Admin123! / User123!"
                   aria-invalid={state.error ? true : undefined}
                   className={`${inputClass} pr-16`}
                 />
