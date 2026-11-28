@@ -17,9 +17,14 @@ export const LOW_STOCK_THRESHOLD = 5;
 
 const SEED_FILE = path.join(process.cwd(), "data", "inventory.json");
 
+const IS_SERVERLESS =
+  Boolean(process.env.VERCEL) ||
+  Boolean(process.env.AWS_LAMBDA_FUNCTION_NAME) ||
+  process.cwd().startsWith("/var/task");
+
 const DATA_DIR =
   process.env.DATA_DIR ||
-  (process.env.VERCEL ? "/tmp" : path.join(process.cwd(), "data"));
+  (IS_SERVERLESS ? "/tmp" : path.join(process.cwd(), "data"));
 const FILE = path.join(DATA_DIR, "inventory.json");
 
 async function ensureDataFile() {

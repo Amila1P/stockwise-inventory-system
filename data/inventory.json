@@ -56,5 +56,15 @@
     "createdBy": "u2",
     "id": "783d4c0e-8112-4b27-a1d3-0871399045d3",
     "createdAt": "2026-11-27T14:38:19.879Z"
+  },
+  {
+    "name": "Books",
+    "category": "Sationery",
+    "quantity": 242,
+    "price": 2,
+    "description": "",
+    "createdBy": "u1",
+    "id": "387d1f7c-006b-42ca-8e33-2112a90ad304",
+    "createdAt": "2026-11-28T06:26:10.268Z"
   }
 ]
